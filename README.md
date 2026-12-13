@@ -1,20 +1,29 @@
-# Spendly — Offline Personal Expense Tracker
+# Galla Petti — Offline Personal Expense Tracker
 
-**Spendly** is an Android-first, completely offline personal expense tracker built with React Native, Expo SDK 58, TypeScript, NativeWind, Expo SQLite, and Drizzle ORM.
+**Galla Petti** is an Android-first, completely offline personal expense tracker built with React Native, Expo SDK 58, TypeScript, NativeWind, Expo SQLite, and Drizzle ORM.
 
 All financial data stays 100% on-device in SQLite—no cloud backend, no online accounts, no banking APIs, and no internet connection required.
 
 ---
 
+## Download
+
+[![Download APK](https://img.shields.io/badge/Download-APK-brightgreen)](https://drive.google.com/file/d/1LwVs1iQVSbkG-nky7mZL2zEscN3saXiO/view?usp=sharing)
+
+Download the latest Android APK from Google Drive and install it directly on your phone (allow "install from unknown sources" if prompted).
+
+---
+
 ## Features
 
-- **Home Dashboard**: Time-of-day greeting, month selector, all-time available balance vs. selected month totals, privacy eye toggle, quick income/expense actions, spending overview (today, this week, this month, average daily spend), monthly budget progress, and 5 most recent transactions.
+- **Home Dashboard**: Time-of-day greeting, month selector, all-time available balance vs. selected month totals, privacy eye toggle, quick income/expense actions, monthly budget progress, and most recent transactions.
 - **Add & Edit Transactions**: Fast numeric entry with safe integer paise parsing (max 2 decimal places), visual category selector with inline custom category creation, payment method labels, native date picker, Zod validation, duplicate-submission prevention, and haptic feedback.
 - **Transaction History**: Date-grouped virtualized `SectionList` with per-day income/expense totals, search (title, category, notes), filtering (type, date presets, custom date range, category, payment method), and sorting (newest, oldest, highest, lowest).
-- **Interactive Spending Calendar**: Monday-first 7-column calendar grid powered by a single grouped SQLite query per month. Supports Expenses (with customizable 5-level colour thresholds), Income, and Net Balance view modes, daily detail panel, zero-expense streaks (excluding future dates), and monthly summary metrics.
-- **Reports & Analytics**: Weekly, Monthly, Yearly, and Custom range reports with 5 local SVG charts (Category Expense Donut, Income vs Expenses Bar, Daily Spending Trend Line, Monthly Expense Comparison Bar, and Payment Method Breakdown) plus computed insights.
-- **Monthly Budget**: Per-month or default monthly spending limit, 80% warning and >100% exceeded alerts, remaining daily spending allowance, and optional local budget warning notifications.
-- **Settings, Security & Backup**: Light/Dark/System themes, daily local reminder notifications, optional biometric app lock with configurable background timeout, CSV transaction export, and full JSON backup/restore with schema validation and atomic transactions.
+- **Interactive Spending Calendar**: Monday-first 7-column calendar grid powered by a single grouped SQLite query per month. Supports Expenses (with customizable 5-level colour thresholds), Income, and Net Balance view modes, plus a daily detail panel.
+- **Reports**: Simple month-by-month view — income, expenses, and savings tiles with a single animated "Where did the money go?" donut chart.
+- **Monthly Budget**: Per-month or default monthly spending limit, 80% warning and >100% exceeded alerts, animated progress bar, remaining daily spending allowance, and optional local budget warning notifications.
+- **Personalization**: User-selectable accent color palettes (Green, Indigo, Violet, Teal, Orange, Rose) applied app-wide via CSS variables, Light/Dark/System themes, and smooth entrance animations throughout.
+- **Settings, Security & Backup**: Daily local reminder notifications, optional biometric app lock with configurable background timeout, CSV transaction export, and full JSON backup/restore with schema validation and atomic transactions.
 
 ---
 
